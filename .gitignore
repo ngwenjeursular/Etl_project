@@ -1,0 +1,13 @@
+# Ignore system & cache files
+__pycache__/
+*.log
+*.aux
+*.out
+
+# Ignore data backups or sensitive files
+*.xlsx
+*.csv
+data/raw/*
+
+# Ignore VS Code settings
+.vscode/
